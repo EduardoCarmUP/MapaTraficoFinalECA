@@ -1,2 +1,2 @@
 # MapaTraficoFinalECA
-Mapa de calor de tráfico en xona metropolitana GDL.
+Mapa de calor de tráfico en zona metropolitana GDL.
